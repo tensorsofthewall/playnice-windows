@@ -7,7 +7,7 @@
 <p align="center"><strong>One audio source. Multiple speakers. On Windows 11.</strong></p>
 
 <p align="center">
-  Play the same sound through up to four speakers at once — including Bluetooth, USB, wired speakers and monitors.
+  Play the same sound through several speakers at once — including Bluetooth, USB, wired speakers and monitors.
 </p>
 
 <p align="center">
@@ -25,9 +25,9 @@
 
 ## What you can do
 
-- **Play on multiple devices.** Combine up to four audio outputs, even when they use different connections.
+- **Play on multiple devices.** Combine up to eight audio outputs, even when they use different connections (what works at once depends on your devices). Add or remove a speaker while the sound plays; the others keep going.
 - **Adjust each speaker independently.** Control volume and mute, play a test sound, and choose stereo, mono, left, right or swapped channels.
-- **Bring speakers closer into sync.** Adjust per-speaker delays by ear and optionally enable drift correction to help keep playback aligned over time.
+- **Bring speakers closer into sync.** Adjust per-speaker delays by ear, or let PlayNice measure the difference between two speakers with a microphone and suggest a delay that you review and apply. Optionally enable drift correction to help keep playback aligned over time.
 - **Save setups for different situations.** Switch between configurations instead of selecting every speaker again.
 - **Recover from disconnects.** If a device drops out, the other speakers can keep playing while PlayNice waits for it to return. It won't silently substitute another device.
 - **Keep controls within reach.** Use the system tray, and optionally launch PlayNice at sign-in. Opening PlayNice again can resume a setup that was playing when you quit.
@@ -62,9 +62,9 @@ For screenshots and detailed instructions, see the [Getting started guide](docs/
 
 ## Current limitations
 
-PlayNice aims for perceptually aligned multi-speaker playback, **not sample-perfect synchronization**. Different devices—especially Bluetooth speakers—may have different or changing delays. For now, delay adjustment is manual, automatic acoustic calibration is not available, and **video lip-sync is not guaranteed**.
+PlayNice aims for perceptually aligned multi-speaker playback, **not sample-perfect synchronization**. Different devices—especially Bluetooth speakers—may have different or changing delays, and a measurement made with a microphone is a starting point to check by ear, not an exact value. **Video lip-sync is not guaranteed.**
 
-Adding or removing a speaker, or changing the audio source, requires restarting audio. Channel and delay changes to an existing speaker take effect after you save them. Updates are installed manually.
+Calibrating two speakers with a microphone needs the audio stopped, a microphone placed where you listen, and a quiet room. Switching a speaker on or off, or changing the audio source, requires restarting audio. Channel and delay changes to an existing speaker take effect after you save them. Updates are installed manually.
 
 ## Help and feedback
 

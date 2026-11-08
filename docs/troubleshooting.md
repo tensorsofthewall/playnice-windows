@@ -18,7 +18,7 @@ Work through these in order. Each one is a separate possible cause.
 6. **Is the cable muted or turned down?** **Master (Windows)** on the source card is the Windows volume of the cable. Check its value and that it is not muted. Also check the cable's volume in Windows Sound settings.
 7. **Are the speakers on, connected and turned up?** Each speaker's own volume and mute (on its row and in Windows Sound settings) apply. A speaker listed as unavailable cannot play.
 8. **Are the speakers switched on in the setup?** Each row has a switch. A speaker switched off in the setup is silent.
-9. **Did you save and restart after changing the setup?** A speaker added to a playing setup starts only after **Restart to apply changes**.
+9. **Did you save after changing the setup?** A speaker you add while the setup plays joins at once (PlayNice says *Speaker added*). A speaker you switch on, or a changed audio source, starts only after **Restart to apply changes**.
 10. **Does the speaker itself work?** Choose **Test** on its row (stop audio first if the playing setup uses it). If you hear the test sound there but not your program, the problem is the routing in Volume mixer; if you hear nothing from **Test** either, the speaker, its Windows volume or its connection is the cause.
 
 If it still fails, [export a diagnostic report](diagnostic-report.md) and [report it](reporting-a-bug.md).
@@ -162,6 +162,7 @@ Speakers play at slightly different times, which can sound like an echo or a sme
 4. **Check the channels.** **Swap sides** or **Left only** on one speaker can sound misaligned.
 5. **Check the delay is applied.** While a saved delay is not yet playing, the row shows the delay that is playing now next to the one that is set. If a Save could not apply it, use **Retry** (or restart playback).
 6. **Different kinds of speakers** (monitor, USB, Bluetooth) have different delays. A delay of up to 500 ms is available.
+7. **Measure it instead of guessing.** Stop the audio and choose **Calibrate speakers…** (see the [Settings guide](settings-guide.md#calibrate-speakers)). It needs a microphone where you listen and a quiet room. If it says it could not measure, it says why (silence, too quiet, timing varied too much). A Bluetooth speaker's measured delay can differ by several milliseconds from run to run, so check the result by ear.
 
 ## Audio is delayed compared with the video
 

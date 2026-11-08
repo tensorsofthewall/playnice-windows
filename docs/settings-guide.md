@@ -91,7 +91,7 @@ PlayNice describes this as lowering the level and stopping audio if the peak lim
 
 ## Per-speaker controls
 
-These are on the main page, for each speaker in the setup. Open a speaker with the arrow at the right of its row. A setup can have up to four speakers.
+These are on the main page, for each speaker in the setup. Open a speaker with the arrow at the right of its row. A setup can have up to eight speakers. While the setup plays, **Add a speaker** and **Remove speaker** take effect at once; the other speakers keep playing. Save to keep the change in the setup.
 
 ### Master and per-speaker Windows volume
 
@@ -138,11 +138,25 @@ A common use: two separate speakers, one set to **Left only** and one to **Right
 
 Each speaker has a **Delay**. It holds that speaker's sound back by a number of milliseconds so that it lines up with a slower speaker. Typically a Bluetooth speaker plays later than a wired one, so you give the **wired** speaker a delay.
 
-- You set it **by ear**. PlayNice does **not** measure the delay for you.
+- You set it **by ear**, or you can start from a measurement (see [Calibrate speakers](#calibrate-speakers)). PlayNice never changes a delay without your choosing to apply it.
 - A changed delay is applied to the playing audio when you **save**, without a restart, as a short cross-fade between the old and the new delay (about 20 to 100 ms, depending on the size of the change). It can be briefly audible. While audio plays, the row shows both the delay that is playing now and the one that is set.
 - **Compare timing** (button in the **Speakers** header) shows every speaker's delay in one panel so you can adjust them side by side. On each slider the handle is the delay you are editing, the bar is the saved delay, and a ring shows the delay that is playing now (only when it differs). It is a display for adjusting by ear: it does not play a test sound and does not detect anything.
 - A delay does not correct for drift over time (see [Drift correction](#drift-correction)).
 - **A speaker delay does not guarantee that picture and sound will match (lip-sync) in a video.** It only moves one speaker later relative to the others; it does not know about the picture. For video, the player's own audio-delay setting may help; that has not been tested with every player.
+
+### Calibrate speakers
+
+**Calibrate speakers…** (in the **Speakers** header, for a saved setup with at least two speakers switched on) measures how much later one speaker plays than another and suggests a delay for the one you want to line up. You can use it instead of listening for the right delay, or to check one you set by ear.
+
+What you need: a microphone (a headset microphone is a poor choice for a Bluetooth headset, because using it can change how that headset connects; a separate USB or phone microphone works), a quiet room, and the audio **stopped** (calibration cannot run while a setup plays).
+
+1. Choose **Calibrate speakers…**. Choose the **reference** speaker, which stays as it is, the speaker to **line up** with it, and the microphone. A Bluetooth speaker usually plays later than a wired one, so make the later speaker the reference.
+2. Put the microphone where you listen. Tick that test sounds may play, and choose **Start measuring**. Short clicks play through each of the two speakers, one after the other, for about twenty seconds, at a low fixed level.
+3. Read the result. If it is good, it says how much later or earlier the speaker plays, the delay that lines them up, and how sure it is. An approximate result says *Low confidence*: tick *I'll check it by ear* before you can apply it. Choose **Apply this delay** to put it in the setup, or **Discard**. Nothing is saved until you apply. The window remembers your choice of speakers and microphone until you quit PlayNice.
+
+If the result is not good, PlayNice proposes nothing and says why (the microphone recorded silence or too little, the timing varied too much, one speaker was not heard). Move the microphone closer, quieten the room and try again.
+
+Limits: it measures two speakers at a time; a Bluetooth speaker's delay can differ from one run to the next by several milliseconds, and sometimes within one run, so treat a measured delay as a starting point and check it by ear; the microphone and the room affect the result; it does not know about video, so **video lip-sync is not guaranteed**. A speaker whose measured delay may be out of date (after a reconnect or a change to the setup) shows **Recalibrate…** in its settings. The delay stays as it is until you decide.
 
 ## Quit, Stop and the tray
 
@@ -197,6 +211,10 @@ If the tray is not ready, PlayNice waits up to about a minute for it before show
 - Starting at sign-in resumes the setup you **started** last. Opening PlayNice yourself resumes differently, based on what **Quit PlayNice** and **Stop audio** recorded (see [Opening PlayNice again](#opening-playnice-again)).
 
 **Test status.** The maintainer reports that one installed copy of PlayNice passed these checks on a real Windows sign-in: the window starts at sign-in, audio resumes, the window stays hidden in the tray, starting PlayNice again shows the existing window, the tray icon comes back after Windows Explorer restarts, and turning **Start PlayNice at sign-in** off works. The exact installer file and build of that copy were not recorded, and no log of the checks is kept with these documents. Not tested: a clean computer, other user accounts or more than one signed-in user, other Windows versions, and how long the tray icon takes to appear. If the window is not where you expect it, see [Troubleshooting](troubleshooting.md#the-window-is-missing-or-hidden-in-the-tray).
+
+## Show performance
+
+**Settings > Advanced > Show performance…** opens live numbers for each speaker while a setup plays: how often it ran out of audio, how full its buffer is, the delay in force, the drift correction asked for, and the engine's processor and memory use. Numbers that have not been measured yet say so instead of showing zero, and nothing is read while the window is closed. It only reads; it changes nothing. The numbers are also summarised in the [diagnostic report](diagnostic-report.md).
 
 ## Diagnostic export
 

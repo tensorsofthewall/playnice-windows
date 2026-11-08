@@ -14,7 +14,7 @@ Windows plays a program's sound on one device. PlayNice needs a virtual playback
 
 ## Will speakers be perfectly in step?
 
-No promise is made. Devices differ in how long they take to play sound, and Bluetooth speakers often add noticeable delay. You can set a delay for each speaker by ear. PlayNice does not measure delay automatically.
+No promise is made. Devices differ in how long they take to play sound, and Bluetooth speakers often add noticeable delay. You can set a delay for each speaker by ear. You can also measure the difference between two speakers with a microphone and apply the suggested delay (see [Calibrate speakers](settings-guide.md#calibrate-speakers)); the result is a starting point to check by ear.
 
 ## Will picture and sound match in a video?
 
@@ -46,7 +46,7 @@ Only after **Quit PlayNice** while sound was playing: opening PlayNice then star
 
 ## Do I have to restart playback to change channels or delay?
 
-No. A changed channel mode or delay is applied to the playing audio when you **Save** it (a delay change is a short cross-fade that may be briefly audible). Adding or removing a speaker, switching one on or off, and changing the audio source still need **Restart to apply changes**. See the [Settings guide](settings-guide.md#saved-applied-and-restarted).
+No. A changed channel mode or delay is applied to the playing audio when you **Save** it (a delay change is a short cross-fade that may be briefly audible). Adding or removing a speaker takes effect at once while the setup plays. Switching a speaker on or off and changing the audio source still need **Restart to apply changes**. See the [Settings guide](settings-guide.md#saved-applied-and-restarted).
 
 ## What happens if a speaker disconnects?
 

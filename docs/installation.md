@@ -2,7 +2,7 @@
 
 PlayNice runs on 64-bit Windows 11. It installs no driver. For the whole path from download to sound, see [Getting started](getting-started.md).
 
-> **Status:** the steps below describe the 0.1.0 installer. It was exercised in a test virtual machine with one administrator account (a new installation, an upgrade from 0.1.0-beta.2, choosing the folder, the optional removal of your data when uninstalling) and with automated checks. It has not been tested on other Windows builds or languages, with several user accounts, or with a different administrator approving the permission prompt.
+> **Status:** the steps below describe the installer. The 0.1.0 installer was exercised in a test virtual machine with one administrator account (a new installation, an upgrade from 0.1.0-beta.2, choosing the folder, the optional removal of your data when uninstalling) and with automated checks. It has not been tested on other Windows builds or languages, with several user accounts, or with a different administrator approving the permission prompt. The 0.2.0 installer was checked by automated tests and a package inspection, but was not installed again in the test virtual machine.
 
 ## Before you start
 

@@ -116,11 +116,13 @@ After you save, a card called **Send audio to PlayNice** explains this last step
 
 ## 9. Add the Bluetooth speaker
 
-Adding or removing a speaker, switching one on or off, or changing the audio source changes the *membership* of the running setup, so it needs a restart of the audio.
+While a setup is playing, a speaker you add joins it straight away and the others keep playing. Switching a speaker on or off, or changing the audio source, still needs a restart of the audio.
 
-1. Choose **Add a speaker**, select the **Bluetooth speaker**, and choose **OK**. Use **Test** on it too.
-2. Choose **Save changes**. The header says the changes are saved but not applied.
-3. Choose **Restart to apply changes**. Audio stops for a moment and starts again with both speakers.
+1. Choose **Add a speaker**, select the **Bluetooth speaker**, and choose **OK**. PlayNice says *Speaker added* when it is playing. Use **Test** on it too.
+2. Choose **Save changes** to keep the speaker in this setup. (If you do not save, it is gone the next time the setup starts.)
+3. To take a speaker out while it plays, open its row and choose **Remove speaker**. Save to keep that too.
+
+If the audio is not playing, adding a speaker only changes the setup; choose **Start audio** when you are ready.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/screenshots/playing-two-speakers-dark.png">

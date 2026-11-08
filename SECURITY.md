@@ -22,8 +22,8 @@ This is a small project run by one maintainer. There is no guaranteed response t
 
 | Version | Supported |
 | --- | --- |
-| 0.1.1 | Yes |
-| 0.1.0 and earlier, including the betas | No: install 0.1.1 over them (your setups and settings are kept) |
+| 0.2.0 | Yes |
+| 0.1.1 and earlier, including the betas | No: install 0.2.0 over them (your setups and settings are kept) |
 
 Only the latest release is supported. PlayNice is a young program, and fixes are published as new releases, not as patches to older ones.
 
